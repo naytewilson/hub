@@ -3,6 +3,10 @@ name: CI
 on:
   push:
     branches: [main, north/local-ci-cutover-20260921]
+  # Lets a change to this workflow prove itself before merge; other PRs stay push-only.
+  pull_request:
+    paths:
+      - ".github/workflows/ci.yml"
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
