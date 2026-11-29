@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main, north/local-ci-cutover-20260921]
+    branches: [main, north/local-ci-cutover-20260921, ci/sengi-overflow]
   # Lets a change to this workflow prove itself before merge; other PRs stay push-only.
   pull_request:
     paths:
